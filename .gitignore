@@ -4,3 +4,4 @@ node_modules/
 .reasonix/
 *.tsbuildinfo
 next-env.d.ts
+reasonix.toml
